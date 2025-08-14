@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Aprende mecanografía</title>
+        <link rel="stylesheet" href="style.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Practica tu Mecanografía</h1>
+                <p>Escribe la frase lo más rápido y preciso posible</p>
+            </header>
+
+            <main>
+                <div class="quote-box">
+                    <p id="quote">Cargando frase...</p>
+                </div>
+
+                <textarea 
+                    id="input" 
+                    placeholder="Empieza a escribir aquí..." 
+                    rows="4">
+                </textarea>
+
+                <div class="stats">
+                    <div class="stat">
+                        <span class="label">Tiempo:</span>
+                        <span id="timer">0s</span>
+                    </div>
+                    <div class="stat">
+                        <span class="label">Velocidad:</span>
+                        <span id="speed">0 PPM</span>
+                    </div>
+                    <div class="stat">
+                        <span class="label">Errores:</span>
+                        <span id="errors">0</span>
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button id="restart">Reiniciar</button>
+                    <button id="changeQuote">Nueva frase</button>
+                </div>
+            </main>
+
+            <footer>
+                <p>Desarrollado por Alejandro Soler | <a href="https://github.com/gh-asc99/aprender-mecanografia.git" target="_blank">Ver en GitHub</a></p>
+            </footer>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
